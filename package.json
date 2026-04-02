@@ -1,0 +1,50 @@
+{
+  "name": "@animusystems/paperclip-plugin-workspace-explorer",
+  "version": "0.1.0",
+  "description": "Browse files, view diffs, and inspect agent workspaces with multi-language syntax highlighting and git integration.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Animus Systems",
+  "paperclipPlugin": {
+    "manifest": "./dist/manifest.js",
+    "worker": "./dist/worker.js",
+    "ui": "./dist/ui/"
+  },
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@paperclipai/plugin-sdk": "^2026.318.0"
+  },
+  "devDependencies": {
+    "@paperclipai/shared": "^2026.318.0",
+    "@codemirror/lang-javascript": "^6.2.2",
+    "@codemirror/lang-python": "^6.1.6",
+    "@codemirror/lang-json": "^6.0.1",
+    "@codemirror/lang-html": "^6.4.9",
+    "@codemirror/lang-css": "^6.3.1",
+    "@codemirror/lang-markdown": "^6.3.1",
+    "@codemirror/lang-yaml": "^6.1.2",
+    "@codemirror/lang-rust": "^6.0.1",
+    "@codemirror/lang-cpp": "^6.0.2",
+    "@codemirror/lang-java": "^6.0.1",
+    "@codemirror/lang-xml": "^6.1.0",
+    "@codemirror/lang-sql": "^6.8.0",
+    "@codemirror/lang-go": "^6.0.1",
+    "@codemirror/lang-php": "^6.0.1",
+    "@codemirror/language": "^6.11.0",
+    "@codemirror/state": "^6.4.0",
+    "@codemirror/view": "^6.28.0",
+    "@lezer/highlight": "^1.2.1",
+    "codemirror": "^6.0.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "esbuild": "^0.27.3",
+    "react": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
